@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "node_luchen",
+      "type": "character",
+      "name": "陆辰",
+      "description": "主角，唯一的双界操控者，表面是普通公司职员，实际拥有同时在现实和隐界使用力量的天才能力。性格沉稳内敛，刻意隐藏实力，但内心有强烈的正义感。",
+      "chapterIds": ["vol1_ch01", "vol1_ch02", "vol1_ch03", "vol1_ch04", "vol1_ch05"]
+    },
+    {
+      "id": "node_suwan",
+      "type": "character",
+      "name": "苏晚",
+      "description": "主角同事，好奇心强，无意中拍到灵兽事件影像，开始接近隐界真相。是主角在现实世界的重要牵挂。",
+      "chapterIds": ["vol1_ch01", "vol1_ch03", "vol1_ch05"]
+    },
+    {
+      "id": "node_fangrui",
+      "type": "character",
+      "name": "方锐",
+      "description": "低阶觉醒者，热血正义但实力有限。是第一个察觉陆辰异常的觉醒者，后来成为陆辰在隐界的重要盟友。",
+      "chapterIds": ["vol1_ch02", "vol1_ch03", "vol1_ch04"]
+    },
+    {
+      "id": "node_foreshadow_boundary",
+      "type": "foreshadow",
+      "name": "边界崩塌的真正原因",
+      "description": "边界裂痕并非自然现象，背后有人为推手——使用禁忌术法的神秘组织试图打破边界融合双界。",
+      "chapterIds": ["vol1_ch04", "vol1_ch05"],
+      "recovered": false
+    },
+    {
+      "id": "node_foreshadow_identity",
+      "type": "foreshadow",
+      "name": "陆辰双界能力的来源",
+      "description": "陆辰为何是唯一的双界操控者？这与他的身世秘密直接相关，也是边界崩塌的关键。",
+      "chapterIds": ["vol1_ch02"],
+      "recovered": false
+    },
+    {
+      "id": "node_foreshadow_forbidden",
+      "type": "foreshadow",
+      "name": "禁忌术法的使用者",
+      "description": "跟踪苏晚的觉醒者使用了不该存在的禁忌术法，暗示隐界内部有势力在暗中破坏边界。",
+      "chapterIds": ["vol1_ch05"],
+      "recovered": false
+    },
+    {
+      "id": "node_story_beast_incursion",
+      "type": "story",
+      "name": "灵兽入侵事件",
+      "description": "第一卷开篇核心事件：低级灵兽突破边界进入现实，迫使陆辰出手，引发后续一系列连锁反应。",
+      "chapterIds": ["vol1_ch01", "vol1_ch02"]
+    },
+    {
+      "id": "node_hook_suwan_danger",
+      "type": "hook",
+      "name": "苏晚被神秘人盯上",
+      "description": "苏晚因拍到灵兽影像被神秘势力关注，成为陆辰的软肋和行动驱动力。",
+      "chapterIds": ["vol1_ch05"]
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_01",
+      "fromNodeId": "node_luchen",
+      "toNodeId": "node_suwan",
+      "type": "related_to",
+      "description": "同事关系，陆辰暗中保护苏晚"
+    },
+    {
+      "id": "rel_02",
+      "fromNodeId": "node_luchen",
+      "toNodeId": "node_fangrui",
+      "type": "related_to",
+      "description": "方锐察觉陆辰异常，从怀疑到结盟"
+    },
+    {
+      "id": "rel_03",
+      "fromNodeId": "node_foreshadow_boundary",
+      "toNodeId": "node_foreshadow_forbidden",
+      "type": "foreshadows",
+      "description": "禁忌术法是边界崩塌人为推手的直接证据"
+    },
+    {
+      "id": "rel_04",
+      "fromNodeId": "node_foreshadow_identity",
+      "toNodeId": "node_foreshadow_boundary",
+      "type": "foreshadows",
+      "description": "陆辰的身世与边界崩塌存在深层关联"
+    },
+    {
+      "id": "rel_05",
+      "fromNodeId": "node_story_beast_incursion",
+      "toNodeId": "node_foreshadow_boundary",
+      "type": "foreshadows",
+      "description": "灵兽入侵是边界崩塌的第一个征兆"
+    },
+    {
+      "id": "rel_06",
+      "fromNodeId": "node_luchen",
+      "toNodeId": "node_hook_suwan_danger",
+      "type": "hooks",
+      "description": "苏晚的危险成为陆辰行动的关键驱动力"
+    }
+  ],
+  "meta": {
+    "updatedAt": 1746120000000,
+    "version": "1.0.0"
+  }
+}

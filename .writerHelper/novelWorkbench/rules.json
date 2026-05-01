@@ -1,0 +1,27 @@
+{
+  "commonWords": [
+    { "id": "cw01", "content": "灵能", "description": "隐界的基础能量形式" },
+    { "id": "cw02", "content": "觉醒", "description": "获得感知隐界能力的过程" },
+    { "id": "cw03", "content": "边界", "description": "分隔现实与隐界的屏障" },
+    { "id": "cw04", "content": "裂隙", "description": "边界上出现的破损" },
+    { "id": "cw05", "content": "领域", "description": "觉醒者在隐界中掌控的空间" },
+    { "id": "cw06", "content": "契约", "description": "维持边界存在的远古约定" },
+    { "id": "cw07", "content": "灵兽", "description": "隐界中的原生生物" },
+    { "id": "cw08", "content": "禁忌术法", "description": "被隐界禁止使用的危险力量" }
+  ],
+  "commonSentences": [
+    { "id": "cs01", "content": "边界的裂痕在扩大", "description": "用于描述危机升级" },
+    { "id": "cs02", "content": "隐界的波动越来越频繁", "description": "用于暗示危机逼近" },
+    { "id": "cs03", "content": "他在两个世界之间", "description": "用于描述主角的特殊处境" }
+  ],
+  "forbiddenWords": [
+    { "id": "fw01", "content": "真实政治人物姓名", "description": "避免影射现实人物" },
+    { "id": "fw02", "content": "现实宗教术语", "description": "宗教题材需谨慎" }
+  ],
+  "forbiddenSentences": [
+    { "id": "fs01", "content": "过度血腥暴力的详细描写", "description": "网文签约红线" },
+    { "id": "fs02", "content": "色情暗示性描写", "description": "网文签约红线" }
+  ],
+  "writingTechniques": "1.双线叙事：现实线与隐界线交替推进，制造信息差和悬念；2.身份反差：同一人物在两个世界的截然不同表现制造爽感；3.世界观揭秘：通过事件逐步揭示隐界规则，避免设定堆砌；4.情感锚点：以苏晚为现实世界的情感锚点，平衡双世界的疏离感；5.碾压节奏：主角出手时干脆利落，不拖泥带水，强化天才无敌感。",
+  "savedAt": 1746120000000
+}

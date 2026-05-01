@@ -1,0 +1,26 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Temp files
+*.tmp
+*.bak
+*.log
+
+# Zip archives (keep source only)
+*.zip

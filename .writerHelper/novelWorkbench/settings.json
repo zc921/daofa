@@ -1,0 +1,10 @@
+{
+  "tabHighlightColors": {
+    "characters": "#4A90D9",
+    "world": "#50C878",
+    "skills": "#FF6B6B",
+    "items": "#FFD700",
+    "scenes": "#9B59B6",
+    "factions": "#E67E22"
+  }
+}
